@@ -16,8 +16,8 @@ Each prompt in this library includes:
 ## 🛠️ Current Prompts (In Progress)
 - [ ] Prompt 1: Short-form product description
 - [ ] Prompt 2: Facebook ad headline variants
-- [ ] Prompt 4: Instagram caption with hook
-- [ ] Prompt 3: Google Shopping title optimization
+- [ ] Prompt 3: Instagram caption with hook
+- [ ] Prompt 4: Google Shopping title optimization
 - [ ] Prompt 5: Email subject line A/B set
 - [ ] Prompt 6: Audience pain-point extractor
 - [ ] Prompt 7: Competitor ad teardown
