@@ -106,3 +106,30 @@ Prompt engineering is not just about writing instructions; it is about **model e
 
 **Why this works:**
 This demonstrates "Few-Shot Prompting." By providing the AI with just one high-quality example, the model immediately adopts the desired brand voice—using short, punchy sentences, specific emojis (🌿), and the exact hashtag format. Without the example, the AI would likely generate a long, generic paragraph.
+
+---
+
+### Prompt 4: Google Shopping Title Optimization
+
+**The Prompt:**
+> Act as an expert e-commerce SEO specialist. I need you to optimize a Google Shopping product title for a new product.
+> 
+> Product details: 750ml Stainless Steel Water Bottle, Matte Black, leak-proof, keeps drinks cold for 24 hours. Brand name: "HydroFlow".
+> 
+> Constraints:
+> - The title must be under 70 characters (this is the mobile cutoff).
+> - Front-load the most important keywords.
+> - Do not use ALL CAPS.
+> - Do not include promotional words like "Sale" or "Free Shipping" (Google penalizes this).
+> 
+> Structure: Brand + Product Type + Key Feature + Size/Color.
+> 
+> Give me 3 different options that fit these rules.
+
+**The Output:**
+> 1. HydroFlow Stainless Steel Water Bottle Leak-Proof 750ml Matte Black (67 characters)
+> 2. HydroFlow Insulated Water Bottle - Keeps Cold 24H - 750ml Matte Black (69 characters)
+> 3. HydroFlow Stainless Steel Water Bottle 24H Cold 750ml Matte Black (65 characters)
+
+**Why this works:**
+Google Shopping requires strict keyword front-loading within a 70-character mobile cutoff. By explicitly providing the structure (Brand + Product Type + Feature + Size) and banning promotional words, the AI generates SEO-optimized titles that comply with Google's best practices. By asking for 3 options, the merchant can A/B test different feature combinations.
