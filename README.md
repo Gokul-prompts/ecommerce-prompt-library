@@ -133,3 +133,32 @@ This demonstrates "Few-Shot Prompting." By providing the AI with just one high-q
 
 **Why this works:**
 Google Shopping requires strict keyword front-loading within a 70-character mobile cutoff. By explicitly providing the structure (Brand + Product Type + Feature + Size) and banning promotional words, the AI generates SEO-optimized titles that comply with Google's best practices. By asking for 3 options, the merchant can A/B test different feature combinations.
+
+---
+
+### Project 2: Automated Review-to-Ad Workflow (Prompt Chaining)
+
+**The Concept:**
+Instead of writing one massive prompt, this workflow uses "Prompt Chaining"—where the output of one prompt becomes the input for the next. This takes unstructured customer data (reviews) and turns it into a ready-to-run ad campaign.
+
+**Step 1: Data Extraction (The Analyst)**
+*Input:* Raw customer reviews.
+*Prompt:* "Act as a Customer Experience Analyst. Extract the top 3 pain points and top 2 benefits from these reviews: [Insert Reviews]."
+*Output:* (AI generated list of pain points like "back pain from desk work" and benefits like "shoulders feel less tense").
+
+**Step 2: The Concept (The Marketer)**
+*Input:* The extracted points from Step 1.
+*Prompt:* "Act as a Direct-Response Marketer. Pick the strongest pain point and benefit. Create a 1-sentence Hook (calling out the pain) and a 1-sentence Promise (explaining the benefit)."
+*Output:* (AI generated hook and promise).
+
+**Step 3: The Final Copy (The Copywriter)**
+*Input:* The Hook and Promise from Step 2.
+*Prompt:* "Act as a Facebook Ad Copywriter. Write a final ad using this Hook and Promise. Format: Hook, 2-3 sentence Body, short CTA, and an Image Idea. Keep under 80 words."
+*Output:* 
+> **Hook:** Yeah, that buzz is annoying at first, but it's the only thing that finally caught you slouching.
+> **Body:** Every gentle vibration is a nudge to sit tall, training your body to notice slouching on its own. Within days, you'll feel your posture before the buzz does. Your back and shoulders will thank you after long desk days.
+> **CTA:** Fix your slouch. Shop now.
+> **Image Idea:** A relaxed person at a desk, sitting tall and smiling, with the small posture device visible on their upper back.
+
+**Why this works:**
+Large language models perform better when a complex task is broken down into smaller, sequential steps. By separating the data analysis from the creative writing, the AI doesn't get overwhelmed. It ensures the final ad copy is strictly based on real customer data (pain points) rather than the AI hallucinating generic marketing fluff.
