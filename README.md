@@ -14,14 +14,14 @@ Each prompt in this library includes:
 4. **Why it works:** The prompt engineering technique used (e.g., role prompting, few-shot, constraints).
 
 ## 🛠️ Current Prompts (In Progress)
-- [ ] Prompt 1: Short-form product description
-- [ ] Prompt 2: Facebook ad headline variants
-- [ ] Prompt 3: Instagram caption with hook
-- [ ] Prompt 4: Google Shopping title optimization
+- [ x] Prompt 1: Short-form product description
+- [ x] Prompt 2: Facebook ad headline variants
+- [ x] Prompt 3: Instagram caption with hook
+- [ x] Prompt 4: Google Shopping title optimization
 - [ ] Prompt 5: Email subject line A/B set
 - [ ] Prompt 6: Audience pain-point extractor
 - [ ] Prompt 7: Competitor ad teardown
-- [ ] Prompt 8: Review-to-ad-copy converter
+- [ x] Prompt 8: Review-to-ad-copy converter
 
 ## 👨‍💻 About Me
 I approach prompts like systems: testable, measurable, and repeatable. 
