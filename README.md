@@ -165,6 +165,34 @@ Prompt engineering is not just about writing instructions; it is about **model e
 
 ---
 
+### Prompt 5: Email Subject Line A/B Set
+
+**The Prompt:**
+> Act as an email marketing specialist.
+> I need you to write five e-mail subject lines for marketing a new product (skincare serum) 
+> 2 using curiosity,
+> 2 using urgency and 1 using personalized question.
+> 
+> Keep it under 50 characters
+> No fake details or deadlines.
+
+**The Output:**
+> **Curiosity**
+> 1. What your skin has been missing (36 chars)
+> 2. The serum step most routines skip (34 chars)
+> 
+> **Urgency**
+> 3. Our new serum just launched (27 chars)
+> 4. Be first to try our new serum (30 chars)
+> 
+> **Personalized question**
+> 5. [First Name], ready to upgrade your glow? (42 chars)
+
+**Why this works:**
+This prompt builds on previous model evaluation findings. By explicitly stating "No fake details or deadlines," the AI was prevented from hallucinating fake sales (like "Black Friday" or "Order by Friday"). Instead, it used authentic urgency related to the product launch, while strictly adhering to the 50-character limit for mobile previews.
+
+---
+
 ## 👨‍💻 About Me
 I approach prompts like systems: testable, measurable, and repeatable. 
 Let's connect on [LinkedIn](https://www.linkedin.com/in/gokulanathan-s-1aba7b318).
